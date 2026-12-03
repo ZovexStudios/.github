@@ -1,0 +1,18 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Official Website
+    url: https://zovexstudios.com
+    about: Learn more about ZOVEX Studios and our products.
+
+  - name: Technical Support
+    url: https://github.com/ZovexStudios/.github/blob/main/SUPPORT.md
+    about: Read our technical support guidelines.
+
+  - name: Security Vulnerability Reporting
+    url: https://github.com/ZovexStudios/.github/blob/main/SECURITY.md
+    about: Report security vulnerabilities privately.
+
+  - name: Zovex Engine Documentation
+    url: https://github.com/ZovexStudios/ZovexDocs
+    about: Access Zovex Engine documentation resources.
