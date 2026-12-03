@@ -1,10 +1,28 @@
-# ZOVEX Studios
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/banner-light.png">
+  <img alt="ZOVEX Studios" src="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/banner-dark.png" width="100%">
+</picture>
 
-**Independent Game Development & Software Technology Studio**
+<h1 align="center">ZOVEX Studios</h1>
 
-Building original games, powerful developer tools, and independent software technologies.
+<h3 align="center">Define the Experience.</h3>
 
-[Website](https://zovexstudios.com) · [Instagram](https://www.instagram.com/zovexstudios/) · [X](https://x.com/zovexstudios) · [YouTube](https://www.youtube.com/@ZovexStudios)
+<p align="center">
+  Independent Game Development & Software Technology Studio
+</p>
+
+<p align="center">
+  <a href="https://zovexstudios.com">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/zovexstudios/">Instagram</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/zovexstudios">X</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@ZovexStudios">YouTube</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:contact@zovexstudios.com">Contact</a>
+</p>
 
 ---
 
@@ -12,84 +30,156 @@ Building original games, powerful developer tools, and independent software tech
 
 ZOVEX Studios is an independent game development and software technology studio based in Türkiye.
 
-Our focus is on creating original gaming experiences, developing proprietary technologies, and building reliable, scalable, and performance-oriented software solutions.
+We develop original gaming experiences, proprietary technologies, developer tools, and innovative software solutions with an emphasis on performance, reliability, creative freedom, and technical independence.
 
-We believe in technical independence, sustainable development, creative freedom, and long-term innovation.
+Our vision is to build sustainable technologies that empower creativity and define meaningful digital experiences.
+
+**Define the Experience.** is the principle behind our creative and engineering philosophy.
 
 ## Our Focus
 
 | Area | Description |
-| --- | --- |
-| Game Development | Original and immersive gaming experiences |
-| Game Engine Development | Independent, modular, and high-performance engine technologies |
-| Developer Tools | Software that improves development workflows and productivity |
-| Artificial Intelligence | AI-native development tools, automation, and MCP integration |
-| Research & Development | Experimental technologies, algorithms, and performance optimization |
-| Software Engineering | Secure, maintainable, and extensible software systems |
+| :--- | :--- |
+| Game Development | Original, immersive, and meaningful gaming experiences. |
+| Game Engine Development | Modular, extensible, and performance-oriented engine technologies. |
+| Developer Tools | Reliable tools that improve development workflows and productivity. |
+| Artificial Intelligence | AI-native development workflows, automation, and intelligent tooling. |
+| Research & Development | Experimental technologies, algorithms, and advanced optimization techniques. |
+| Software Engineering | Secure, maintainable, scalable, and independent software solutions. |
 
-## Zovex Engine
+## Our Projects
 
-**In active development**
+### Zovex Engine
 
-Zovex Engine is our proprietary, general-purpose game engine being developed from scratch in Rust.
+![Development Status](https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square)
+![Rust](https://img.shields.io/badge/Language-Rust-000000?style=flat-square&logo=rust)
+![License](https://img.shields.io/badge/License-Proprietary-blue?style=flat-square)
 
-The project aims to provide a modular, extensible, performance-oriented, and AI-native ecosystem for 2D and 3D game development.
+Zovex Engine is our proprietary, general-purpose game engine being developed from the ground up in Rust.
 
-### Target Capabilities
+The engine is designed around a modular architecture, technical independence, hardware-aware optimization, extensibility, and native artificial intelligence integration.
 
-- Modular and extensible engine architecture
-- DirectX 11, DirectX 12, and Vulkan
-- General-purpose 2D and 3D game development
-- ZovexScript — our own programming language
-- Native Model Context Protocol (MCP) integration
-- Advanced CPU, GPU, and memory management
-- Hardware-accelerated ray tracing
-- NVIDIA DLSS, AMD FSR, and Intel XeSS integration
-- Custom editor and project management tools
-- Native plugin and module development SDK
-- Integrated development, testing, and build automation
-- Commercial game development and distribution
+#### Target Capabilities
 
-Zovex Engine is currently in early development. The capabilities listed above represent development objectives and should not be interpreted as released features.
+| Technology | Development Objective |
+| :--- | :--- |
+| Engine Architecture | Modular microkernel and extensible engine systems |
+| Graphics APIs | DirectX 11, DirectX 12, and Vulkan |
+| Game Development | General-purpose 2D and 3D development |
+| Programming Language | ZovexScript — our own programming language |
+| Artificial Intelligence | Native Model Context Protocol integration |
+| Resource Management | Advanced CPU, GPU, RAM, and VRAM management |
+| Rendering | Modern rendering and hardware-accelerated ray tracing |
+| Graphics Technologies | NVIDIA DLSS, AMD FSR, and Intel XeSS |
+| Development Environment | Custom editor and project management applications |
+| Extensibility | Native module, plugin, and SDK infrastructure |
+| Automation | Integrated development, testing, profiling, and build systems |
+| Distribution | Commercial game development and distribution |
 
-## Engineering Principles
+> Zovex Engine is currently in early development. These capabilities represent development objectives, not confirmed or publicly released features.
 
-- Performance and resource efficiency
-- Modular and maintainable architecture
-- Technical independence
-- Security and reliability
-- Clean and sustainable code
-- Hardware-aware optimization
-- AI-native development workflows
-- Responsible software development
+[Documentation Repository](https://github.com/ZovexStudios/ZovexDocs)
 
-## Documentation
+## Engineering Philosophy
 
-Official technical documentation, developer guides, SDK references, and programming language documentation will be made available as our technologies mature.
+Our engineering approach is guided by the following principles:
 
-- [Zovex Engine Documentation Repository](https://github.com/ZovexStudios/ZovexDocs)
+- **Technical Independence** — Develop and maintain our own core technologies.
+- **Performance** — Prioritize efficient use of hardware and system resources.
+- **Modularity** — Build independent, reusable, and extensible components.
+- **Code Quality** — Maintain clean, understandable, and sustainable code.
+- **Security** — Protect users, software, and intellectual property.
+- **Reliability** — Validate implementations through testing and measurable results.
+- **Innovation** — Explore new technologies and engineering approaches.
+- **Creative Freedom** — Build technology that enables creativity.
+- **Responsible AI Integration** — Use artificial intelligence to improve engineering workflows while maintaining accountability and quality.
 
-## Official Links
+## Documentation & Developer Resources
 
-| Platform | Address |
-| --- | --- |
+Official documentation, technical references, development guides, and SDK resources will be made available as our technologies mature.
+
+| Resource | Description |
+| :--- | :--- |
+| [Zovex Engine Documentation](https://github.com/ZovexStudios/ZovexDocs) | Official engine documentation repository |
+| [Organization Resources](https://github.com/ZovexStudios/.github) | Shared organization resources and development standards |
+| [Contribution Guidelines](https://github.com/ZovexStudios/.github/blob/main/CONTRIBUTING.md) | Engineering and contribution requirements |
+| [Technical Support](https://github.com/ZovexStudios/.github/blob/main/SUPPORT.md) | Support and assistance guidelines |
+| [Security Policy](https://github.com/ZovexStudios/.github/blob/main/SECURITY.md) | Responsible vulnerability reporting |
+| [Code of Conduct](https://github.com/ZovexStudios/.github/blob/main/CODE_OF_CONDUCT.md) | Community and professional conduct standards |
+
+## Brand Identity
+
+The ZOVEX Studios visual identity represents our commitment to originality, independence, and creative expression.
+
+Our official branding assets and usage policies are available below.
+
+| Resource | Description |
+| :--- | :--- |
+| [Brand Assets](https://github.com/ZovexStudios/.github/tree/main/assets/branding) | Official logos, banners, icons, and visual assets |
+| [Brand Guidelines](https://github.com/ZovexStudios/.github/blob/main/BRAND_GUIDELINES.md) | Official visual identity usage guidelines |
+| [Trademark & Brand Usage](https://github.com/ZovexStudios/.github/blob/main/TRADEMARK.md) | Brand identity and usage policies |
+| [Copyright Notice](https://github.com/ZovexStudios/.github/blob/main/COPYRIGHT.md) | Intellectual property and copyright information |
+
+Public availability of branding assets does not constitute permission for unauthorized reproduction, modification, or commercial use.
+
+## Security & Privacy
+
+ZOVEX Studios is committed to secure software development, responsible disclosure, and the protection of confidential information.
+
+Security vulnerabilities should be reported privately through our official communication channels.
+
+For more information, please review our [Security Policy](https://github.com/ZovexStudios/.github/blob/main/SECURITY.md).
+
+## Official Channels
+
+| Platform | Official Address |
+| :--- | :--- |
 | Website | [zovexstudios.com](https://zovexstudios.com) |
-| Türkiye | [zovexstudios.com.tr](https://zovexstudios.com.tr) |
+| Türkiye Website | [zovexstudios.com.tr](https://zovexstudios.com.tr) |
 | Instagram | [@zovexstudios](https://www.instagram.com/zovexstudios/) |
 | X | [@zovexstudios](https://x.com/zovexstudios) |
 | YouTube | [@ZovexStudios](https://www.youtube.com/@ZovexStudios) |
-| Contact | [contact@zovexstudios.com](mailto:contact@zovexstudios.com) |
+| GitHub | [ZovexStudios](https://github.com/ZovexStudios) |
+| Email | [contact@zovexstudios.com](mailto:contact@zovexstudios.com) |
+
+## Business & Collaboration
+
+For business inquiries, professional collaboration, partnerships, licensing, and technology-related opportunities, please contact us through our official email address.
+
+**contact@zovexstudios.com**
 
 ## Intellectual Property
 
-Unless otherwise specified, ZOVEX Studios' proprietary software, technologies, branding, and associated intellectual property are not distributed under an open-source license.
+Unless otherwise specified, proprietary software, technologies, branding, and original materials belonging to ZOVEX Studios are not distributed under an open-source license.
 
-Individual projects may have their own licensing and distribution terms.
+Individual projects may have separate licensing and distribution terms. Third-party technologies and materials remain subject to their respective licenses.
 
 ---
 
-**ZOVEX Studios**
+<p align="center">
+  <a href="https://zovexstudios.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/logo-black-background.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/logo-white-background.png">
+      <img alt="ZOVEX Studios Logo" src="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/logo-black-background.png" width="120">
+    </picture>
+  </a>
+</p>
 
-Game Development · Software Engineering · Research & Development
+<h3 align="center">ZOVEX Studios</h3>
 
-Copyright © 2026 ZOVEX Studios. All rights reserved.
+<p align="center">
+  <strong>Define the Experience.</strong>
+</p>
+
+<p align="center">
+  Game Development · Software Engineering · Research & Development
+</p>
+
+<p align="center">
+  Türkiye
+</p>
+
+<p align="center">
+  Copyright © 2026 ZOVEX Studios. All rights reserved.
+</p>
