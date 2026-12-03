@@ -1,0 +1,87 @@
+name: Feature Request
+description: Suggest a new feature or improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing your ideas with ZOVEX Studios.
+
+  - type: input
+    id: product
+    attributes:
+      label: Product
+      placeholder: Product or project name
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - New functionality
+        - Performance
+        - User interface
+        - Developer experience
+        - Compatibility
+        - Accessibility
+        - Documentation
+        - Security
+        - Artificial intelligence
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: Describe the problem or limitation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature or improvement.
+    validations:
+      required: true
+
+  - type: textarea
+    id: usecases
+    attributes:
+      label: Use Cases
+      description: Explain how this feature would benefit users or developers.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+
+  - type: textarea
+    id: performance
+    attributes:
+      label: Performance and Compatibility Considerations
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched for existing feature requests.
+          required: true
+        - label: I understand that submission does not guarantee implementation.
+          required: true
+        - label: I agree to follow the Code of Conduct.
+          required: true
