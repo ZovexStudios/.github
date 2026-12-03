@@ -1,8 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/banner-light.png">
-  <img alt="ZOVEX Studios" src="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/banner-dark.png" width="100%">
-</picture>
+<p align="center">
+  <a href="https://zovexstudios.com">
+    <img src="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/banner-transparan.png" alt="ZOVEX Studios" width="100%">
+  </a>
+</p>
 
 <h1 align="center">ZOVEX Studios</h1>
 
@@ -51,9 +51,9 @@ Our vision is to build sustainable technologies that empower creativity and defi
 
 ### Zovex Engine
 
-![Development Status](https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square)
-![Rust](https://img.shields.io/badge/Language-Rust-000000?style=flat-square&logo=rust)
-![License](https://img.shields.io/badge/License-Proprietary-blue?style=flat-square)
+**Status:** In active development  
+**Primary Language:** Rust  
+**Licensing Model:** Proprietary
 
 Zovex Engine is our proprietary, general-purpose game engine being developed from the ground up in Rust.
 
@@ -109,6 +109,10 @@ Official documentation, technical references, development guides, and SDK resour
 
 ## Brand Identity
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/logo-branding-transparan-background.png" alt="ZOVEX Studios Brand Identity" width="320">
+</p>
+
 The ZOVEX Studios visual identity represents our commitment to originality, independence, and creative expression.
 
 Our official branding assets and usage policies are available below.
@@ -158,11 +162,7 @@ Individual projects may have separate licensing and distribution terms. Third-pa
 
 <p align="center">
   <a href="https://zovexstudios.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/logo-black-background.png">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/logo-white-background.png">
-      <img alt="ZOVEX Studios Logo" src="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/logo-black-background.png" width="120">
-    </picture>
+    <img src="https://raw.githubusercontent.com/ZovexStudios/.github/main/assets/branding/logo-transparan-background.png" alt="ZOVEX Studios Logo" width="120">
   </a>
 </p>
 
