@@ -59,6 +59,22 @@ Zovex Engine is our proprietary, general-purpose game engine being developed fro
 
 The engine is designed around a modular architecture, technical independence, hardware-aware optimization, extensibility, and native artificial intelligence integration.
 
+#### Current Status
+
+Zovex Engine is in private development and is not publicly available. The latest internal milestone is **0.1.0 — Foundation Milestone** (December 2026). It was tested internally on Windows 11 x64 only.
+
+| Area | Status in the current internal builds |
+| :--- | :--- |
+| Platform | Windows x64 |
+| Graphics APIs | Direct3D 12 and Vulkan backends. Direct3D 11 is not implemented. |
+| Development | 2D and 3D projects, scenes and physics |
+| Programming Language | ZovexScript compiler and sandboxed virtual machine |
+| Editor | Custom editor with a project start screen and play mode |
+| Artificial Intelligence | Model Context Protocol server with permission checks and audit logging |
+| Extensibility | Native and script plugins |
+| Ray Tracing | Hardware support is detected; no ray-traced rendering yet |
+| Upscalers | NVIDIA DLSS, AMD FSR and Intel XeSS are not integrated |
+
 #### Target Capabilities
 
 | Technology | Development Objective |
@@ -96,7 +112,7 @@ Our engineering approach is guided by the following principles:
 
 ## Documentation & Developer Resources
 
-Official documentation, technical references, development guides, and SDK resources will be made available as our technologies mature.
+Zovex Engine documentation is being written in the public [ZovexDocs](https://github.com/ZovexStudios/ZovexDocs) repository. It describes the engine as it exists today and marks features that are not available yet.
 
 | Resource | Description |
 | :--- | :--- |
