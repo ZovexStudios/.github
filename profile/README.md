@@ -61,14 +61,14 @@ The engine is designed around a modular architecture, technical independence, ha
 
 #### Current Status
 
-Zovex Engine is in private development and is not publicly available. The latest internal milestone is **0.1.0 — Foundation Milestone** (December 2026). It was tested internally on Windows 11 x64 only.
+Zovex Engine is in private development and is not publicly available. The latest internal milestone is **0.1.2 — Native SDK & Rust Integration** (December 2026). It was tested internally on Windows 11 x64 only.
 
 | Area | Status in the current internal builds |
 | :--- | :--- |
 | Platform | Windows x64 |
 | Graphics APIs | Direct3D 12 and Vulkan backends. Direct3D 11 is not implemented. |
 | Development | 2D and 3D projects, scenes and physics |
-| Programming Language | ZovexScript compiler and sandboxed virtual machine |
+| Programming Languages | ZovexScript compiler and sandboxed virtual machine; gameplay code in Rust through a native SDK (native code is not sandboxed and loads only after the user trusts it) |
 | Editor | Custom editor with a project start screen and play mode |
 | Artificial Intelligence | Model Context Protocol server with permission checks and audit logging |
 | Extensibility | Native and script plugins |
