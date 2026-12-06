@@ -15,6 +15,8 @@
 <p align="center">
   <a href="https://zovexstudios.com">Website</a>
   &nbsp;·&nbsp;
+  <a href="https://docs.zovexstudios.com">Documentation</a>
+  &nbsp;·&nbsp;
   <a href="https://www.instagram.com/zovexstudios/">Instagram</a>
   &nbsp;·&nbsp;
   <a href="https://x.com/zovexstudios">X</a>
@@ -112,11 +114,12 @@ Our engineering approach is guided by the following principles:
 
 ## Documentation & Developer Resources
 
-Zovex Engine documentation is being written in the public [ZovexDocs](https://github.com/ZovexStudios/ZovexDocs) repository. It describes the engine as it exists today and marks features that are not available yet.
+Zovex Engine documentation is published at [docs.zovexstudios.com](https://docs.zovexstudios.com) and written in the public [ZovexDocs](https://github.com/ZovexStudios/ZovexDocs) repository. It describes the engine as it exists today and marks features that are not available yet.
 
 | Resource | Description |
 | :--- | :--- |
-| [Zovex Engine Documentation](https://github.com/ZovexStudios/ZovexDocs) | Official engine documentation repository |
+| [Zovex Engine Documentation](https://docs.zovexstudios.com) | Official engine documentation site |
+| [ZovexDocs](https://github.com/ZovexStudios/ZovexDocs) | Source repository of the documentation |
 | [Organization Resources](https://github.com/ZovexStudios/.github) | Shared organization resources and development standards |
 | [Contribution Guidelines](https://github.com/ZovexStudios/.github/blob/main/CONTRIBUTING.md) | Engineering and contribution requirements |
 | [Technical Support](https://github.com/ZovexStudios/.github/blob/main/SUPPORT.md) | Support and assistance guidelines |
@@ -156,6 +159,7 @@ For more information, please review our [Security Policy](https://github.com/Zov
 | :--- | :--- |
 | Website | [zovexstudios.com](https://zovexstudios.com) |
 | Türkiye Website | [zovexstudios.com.tr](https://zovexstudios.com.tr) |
+| Documentation | [docs.zovexstudios.com](https://docs.zovexstudios.com) |
 | Instagram | [@zovexstudios](https://www.instagram.com/zovexstudios/) |
 | X | [@zovexstudios](https://x.com/zovexstudios) |
 | YouTube | [@ZovexStudios](https://www.youtube.com/@ZovexStudios) |

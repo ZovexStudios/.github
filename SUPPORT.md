@@ -19,7 +19,7 @@ When requesting technical assistance, include:
 
 Official product documentation and developer resources will be published as our technologies become available.
 
-- Zovex Engine: https://github.com/ZovexStudios/ZovexDocs
+- Zovex Engine: https://docs.zovexstudios.com (source: https://github.com/ZovexStudios/ZovexDocs)
 
 ## Security Issues
 
