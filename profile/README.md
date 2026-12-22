@@ -63,15 +63,19 @@ The engine is designed around a modular architecture, technical independence, ha
 
 #### Current Status
 
-Zovex Engine is in private development and is not publicly available. The latest internal milestone is **0.1.2 — Native SDK & Rust Integration** (December 2026). It was tested internally on Windows 11 x64 only.
+Zovex Engine is in private development and is not publicly available. The latest internal milestone is **0.1.9 — Animation and 2D** (December 2026). It was tested internally on Windows 11 x64 only.
 
 | Area | Status in the current internal builds |
 | :--- | :--- |
 | Platform | Windows x64 |
 | Graphics APIs | Direct3D 12 and Vulkan backends. Direct3D 11 is not implemented. |
-| Development | 2D and 3D projects, scenes and physics |
+| Development | 2D and 3D projects with scenes, prefabs, physics, input actions and saved games |
+| Rendering | glTF 2.0 models, material files, cascaded shadows, sky, fog, bloom and FXAA |
+| Animation & 2D | Skeletal animation, state machines, sprite sheets, tile maps and particles |
+| Audio & Game UI | 2D and 3D sound with buses; text, images, buttons and layouts |
 | Programming Languages | ZovexScript compiler and sandboxed virtual machine; gameplay code in Rust through a native SDK (native code is not sandboxed and loads only after the user trusts it) |
-| Editor | Custom editor with a project start screen and play mode |
+| Editor | Custom editor with a project hub and play mode, in English and Turkish |
+| Game Builds | Packaged games for Windows x64 in four configurations; executables are not signed |
 | Artificial Intelligence | Model Context Protocol server with permission checks and audit logging |
 | Extensibility | Native and script plugins |
 | Ray Tracing | Hardware support is detected; no ray-traced rendering yet |
